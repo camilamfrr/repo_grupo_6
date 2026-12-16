@@ -2,6 +2,6 @@
 window.TARJETAS.push({
   nombre: "Ramiro Mouro",
   rol: "Base de datos SQL",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-4 y subilo con un PR.",
-  avatar: "⚡"
+  descripcion: "Me encargo principalmente de diseñar, construir, mantener y optimizar la estructura y codigo de la base de datos.",
+  avatar: "🛢️"
 });
