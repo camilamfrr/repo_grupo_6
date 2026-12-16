@@ -3,7 +3,7 @@ window.TARJETAS.push({
   nombre: "Camila Ferro",
   rol: "PM · Coordinación y Merges",
   descripcion: "Creé el repo del grupo, armé develop y reviso los Pull Requests del equipo.",
-  avatar: "🧭",
+  avatar: "🌟",
   esPM: true
 });
 
