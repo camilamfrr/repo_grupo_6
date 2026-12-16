@@ -1,8 +1,8 @@
 // archivo del pm, edita tus datos aca sin tocar el resto
 window.TARJETAS.push({
-  nombre: "Nombre del PM",
+  nombre: "Erik Robles",
   rol: "PM · Coordinación y Merges",
-  descripcion: "Creé el repo del grupo, armé develop y reviso los Pull Requests del equipo.",
-  avatar: "🧭",
+  descripcion: "Organizo las tareas del equipo, coordino el desarrollo del proyecto integrador y superviso la integración del código.",
+  avatar: "💻",
   esPM: true
 });
