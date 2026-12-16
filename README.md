@@ -3,15 +3,18 @@
 Breve descripción del equipo y del proyecto integrador que están desarrollando.
 
 ## Asignación de tarjetas (Cero Merge Conflicts)
-- `tarjetas/pm.js` → **Erik Robles, Camila Ferro**
-- `tarjetas/integrante-1.js` → **Nombre Integrante 1**
-- `tarjetas/integrante-2.js` → **Nombre Integrante 2**
-- `tarjetas/integrante-3.js` → **Nombre Integrante 3**
-- `tarjetas/integrante-4.js` → **Nombre Integrante 4**
-- `tarjetas/integrante-5.js` → **Lautaro Aguirre**
-- `tarjetas/integrante-9.js` → **Tomás Quiroz**
+
+- `tarjetas/pm.js` → **Erik (PM)**
+- `tarjetas/pm-2.js` → **Cami (PM)**
+- `tarjetas/integrante-1.js` → **Pato**
+- `tarjetas/integrante-2.js` → **Rama**
+- `tarjetas/integrante-3.js` → **Lautaro**
+- `tarjetas/integrante-4.js` → **Lucas**
+- `tarjetas/integrante-5.js` → **Franco**
+- `tarjetas/integrante-6.js` → **Cami Vera**
+- `tarjetas/integrante-7.js` → **Tomás**
+
 
 ## Cómo ver la página
-Abrir el archivo `index.html` en cualquier navegador web (funciona con doble clic).
 
-aaaaaa
+Abrir el archivo `index.html` en cualquier navegador web (funciona con doble clic).
