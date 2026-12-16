@@ -1,7 +1,7 @@
 // archivo del integrante 4, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 4",
-  rol: "Rol / Tarea asignada",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-4 y subilo con un PR.",
-  avatar: "⚡"
+  nombre: "Ramiro Mouro",
+  rol: "Base de datos SQL",
+  descripcion: "Me encargo principalmente de diseñar, construir, mantener y optimizar la estructura y codigo de la base de datos.",
+  avatar: "🛢️"
 });

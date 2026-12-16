@@ -14,6 +14,7 @@ Breve descripción del equipo y del proyecto integrador que están desarrollando
 - `tarjetas/integrante-6.js` → **Cami Vera**
 - `tarjetas/integrante-7.js` → **Tomás**
 
+
 ## Cómo ver la página
 
 Abrir el archivo `index.html` en cualquier navegador web (funciona con doble clic).
