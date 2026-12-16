@@ -10,6 +10,7 @@ Breve descripción del equipo y del proyecto integrador que están desarrollando
 - `tarjetas/integrante-3.js` → **Nombre Integrante 3**
 - `tarjetas/integrante-4.js` → **Nombre Integrante 4**
 - `tarjetas/integrante-5.js` → **Lautaro Aguirre**
+- `tarjetas/integrante-9.js` → **Tomás Quiroz**
 
 ## Cómo ver la página
 
