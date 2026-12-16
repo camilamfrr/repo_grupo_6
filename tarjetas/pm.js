@@ -2,13 +2,8 @@
 window.TARJETAS.push({
   nombre: "Erik Robles",
   rol: "PM · Coordinación y Desarrollo",
-<<<<<<< Updated upstream
   descripcion: "Organizo las tareas del equipo, coordino el desarrollo del proyecto integrador y superviso la integración del código.",
-  avatar: "💻",
-=======
-  descripcion: "Organizo las tareas del equipo, coordino el desarrollo del proyecto y superviso la integración del código.",
   avatar: "🧭",
->>>>>>> Stashed changes
   esPM: true
 });
 
