@@ -37,6 +37,6 @@ if (contador) {
 const saludoBtn = document.getElementById('saludoBtn');
 if (saludoBtn) {
   saludoBtn.addEventListener('click', () => {
-    alert('¡Bienvenidos a la página de nuestro equipo! 🚀');
+    alert('Grupo 6 · GymFlow — Proyecto Integrador Fundación Pescar 2026.');
   });
 }
