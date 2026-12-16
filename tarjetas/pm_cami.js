@@ -6,3 +6,13 @@ window.TARJETAS.push({
   avatar: "🧭",
   esPM: true
 });
+
+window.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".integrante").forEach((card) => {
+    const nombre = card.querySelector("h3");
+    const avatar = card.querySelector(".avatar");
+    if (nombre && avatar && nombre.textContent.trim() === "Camila Ferro") {
+      avatar.innerHTML = `<img src="https://github.com/camilamfrr.png" alt="Camila Ferro" style="width:44px;height:44px;border-radius:50%;object-fit:cover;display:block;">`;
+    }
+  });
+});
