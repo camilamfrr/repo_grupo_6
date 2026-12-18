@@ -1,6 +1,6 @@
-# Grupo 00 · Nombre del Equipo
+# Grupo 06 · GymFlow
 
-Breve descripción del equipo y del proyecto integrador que están desarrollando.
+Plataforma de reserva de clases(turnos) para un gimnasio con posibilidad de agregar rutinas personalizadas y pasarela de pagos.
 
 ## Asignación de tarjetas (Cero Merge Conflicts)
 
